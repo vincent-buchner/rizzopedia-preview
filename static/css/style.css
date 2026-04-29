@@ -1,0 +1,153 @@
+body {
+    min-height: 100vh;
+}
+
+.home-masthead {
+    background-image: url(/static/images/home-page-bg.png);
+    background-position: 0 50%;
+    background-size: cover;
+    background-repeat: no-repeat;
+    overflow: hidden;
+}
+
+.rizz-masthead {
+    background-color: #B1D477;
+}
+
+.no-rizz-masthead {
+    background-color: #ECA2A0;
+}
+
+.error-masthead {
+    background-color: #CECECD;
+}
+
+.rizz-display {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 50px;
+    background: linear-gradient(145deg, #bde37f, #9fbf6b);
+    box-shadow:  32px 32px 64px #819b57,
+                 -32px -32px 64px #e1ff97;
+}
+
+.no-rizz-display {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 50px;
+    background: linear-gradient(145deg, #fdadab, #d49290);
+    box-shadow:  32px 32px 64px #ac7675,
+                 -32px -32px 64px #ffcecb;
+}
+
+.error-display {
+    border-radius: 50px;
+    background: linear-gradient(145deg, #dcdcdb, #b9b9b9);
+    box-shadow:  32px 32px 64px #969696,
+             -32px -32px 64px #ffffff;
+}
+
+#main-logo {
+    width: 100px;
+    height: 100px;
+}
+
+#brand-logo {
+    width: 50px;
+    height: 50px;
+}
+
+.shoot-btn {
+    background-color: #da496c !important;
+    transition: 0.3s ease-in !important;
+}
+
+.shoot-btn:hover {
+    font-size: 120%;
+}
+
+.input-rizz {
+    width: 80%;
+    border-radius: 50px;
+    background: #fde8fc;
+    box-shadow:0 0 15px 4px rgba(0,0,0,0.06);
+    border-color: white;
+    padding: 10px;
+}
+
+.custom-shape-divider-bottom-1674138169 {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    overflow: hidden;
+    line-height: 0;
+    transform: rotate(180deg);
+}
+
+.custom-shape-divider-bottom-1674138169 svg {
+    position: relative;
+    display: block;
+    width: calc(100% + 1.3px);
+    height: 55px;
+    
+}
+
+.custom-shape-divider-bottom-1674138169 .shape-fill {
+    fill: #FFFFFF;
+}
+
+.custom-shape-divider-top-1674419028 {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    overflow: hidden;
+    line-height: 0;
+}
+
+.custom-shape-divider-top-1674419028 svg {
+    position: relative;
+    display: block;
+    width: calc(100% + 1.3px);
+    height: 150px;
+    z-index: 1;
+}
+
+.custom-shape-divider-top-1674419028 .shape-fill {
+    fill: #FFFFFF;
+
+}
+
+.custom-shape-divider-top-1674429569 {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    overflow: hidden;
+    line-height: 0;
+    transform: rotate(180deg);
+}
+
+.custom-shape-divider-top-1674429569 svg {
+    position: relative;
+    display: block;
+    width: calc(100% + 1.3px);
+    height: 177px;
+}
+
+.custom-shape-divider-top-1674429569 .shape-fill {
+    fill: #DA496C;
+}
+
+.spacer {
+    aspect-ratio: 960/100;
+    width: 100%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.layer1 {
+    background-image: url('/static/images/layered-waves-haikei.svg');
+}

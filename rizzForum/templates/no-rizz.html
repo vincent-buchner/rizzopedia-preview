@@ -1,0 +1,48 @@
+{% extends "base.html" %} {% block content %}
+
+<main>
+  <section class="container-fluid d-flex flex-column justify-content-center align-items-center p-0">
+
+    <div class="row w-100">
+
+      <div class="col-md-12 container-fluid vh100 d-flex flex-column justify-content-center align-items-center no-rizz-masthead position-relative">
+
+        <div class="container-fluid d-flex flex-column justify-content-around align-items-center">
+
+          <!-- Card -->
+          <div class="no-rizz-display d-flex justify-content-center align-items-center flex-column position-relative p-5 m-3 vh50">
+
+            <!-- icon -->
+            <i class="fas fa-window-close text-white display-1 mt-5"></i>
+
+            <h1 class="main-font text-white text-center m-3">
+              No <u>Rizz</u> 📸😐
+            </h1>
+            <h3 class="main-font text-black-50 text-center">
+              Sentence: <i>{{ sentence }}</i>
+            </h3>
+            <h4 class="sub-font text-black-50 text-center mb-5">
+              Number of tokens identified: {{ numberOfTokens }}
+            </h4>
+
+            <h5 class="text-white-50 text-center position-absolute" style="bottom: 15px">
+              Screenshot and share with a friend! <i>rizzopedia.up.railway.app</i>
+            </h5>
+
+          </div>
+
+          <!-- Try Again -->
+
+          <a class="nav-link text-black-50" href="/">Try again</a>
+
+
+        </div>
+
+      </div>
+
+    </div>
+    
+  </section>
+</main>
+
+{% endblock %}

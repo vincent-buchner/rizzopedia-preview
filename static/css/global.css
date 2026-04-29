@@ -1,0 +1,57 @@
+@font-face {
+    font-family: "Cocogoose";
+    src: url(/static/fonts/Cocogoose\ Pro-trial.ttf);
+}
+
+@font-face {
+    font-family: "louis-george";
+    src: url(/static/fonts/Louis\ George\ Cafe.ttf);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+}
+
+.main-font {
+    font-family: "Cocogoose";
+}
+
+.sub-font {
+    font-family: "louis-george";
+}
+
+.ghost-bg {
+    border-radius: 43px;
+    background: rgba(255, 255, 255, 0.5);
+    box-shadow:  34px 34px 67px #c4a6d3,
+                -34px -34px 67px #ffe6ff;
+    border: 2px solid #fff;
+}
+
+.ghost-bg-second {
+    border-radius: 43px;
+    background: rgba(255, 255, 255, 0.7);
+    box-shadow:  34px 34px 67px #c4a6d3,
+                -34px -34px 67px #ffe6ff;
+    border: 1px solid #fff;
+}
+
+.vh30 {
+    min-height: 30vh;
+}
+
+.vh50 {
+    min-height: 50vh;
+}
+
+.vh80 {
+    min-height: 80vh;
+}
+
+.vh100 {
+    min-height: 100vh;
+}

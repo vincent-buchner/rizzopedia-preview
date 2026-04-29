@@ -1,0 +1,1 @@
+web: gunicorn rizzopedia.wsgi
